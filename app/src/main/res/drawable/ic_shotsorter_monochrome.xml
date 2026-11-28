@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 뒤쪽 카드는 윤곽선만 -->
+    <group
+        android:pivotX="48"
+        android:pivotY="56"
+        android:rotation="-9">
+        <path
+            android:pathData="M38,32H58A5,5 0 0 1 63,37V75A5,5 0 0 1 58,80H38A5,5 0 0 1 33,75V37A5,5 0 0 1 38,32Z"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="3" />
+    </group>
+    <!-- 앞쪽 카드: 체크 모양을 뚫어서(evenOdd) 표현 -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M44,30H64A5,5 0 0 1 69,35V73A5,5 0 0 1 64,78H44A5,5 0 0 1 39,73V35A5,5 0 0 1 44,30ZM48.59,52.41L51.83,55.66L59.26,46.58L62.74,49.42L52.17,62.34L45.41,55.59Z" />
+</vector>

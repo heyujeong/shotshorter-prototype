@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 뒤쪽 카드 (살짝 기울어진 반투명 흰색) -->
+    <group
+        android:pivotX="48"
+        android:pivotY="56"
+        android:rotation="-9">
+        <path
+            android:fillColor="#73FFFFFF"
+            android:pathData="M38,32H58A5,5 0 0 1 63,37V75A5,5 0 0 1 58,80H38A5,5 0 0 1 33,75V37A5,5 0 0 1 38,32Z" />
+    </group>
+    <!-- 앞쪽 카드 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M44,30H64A5,5 0 0 1 69,35V73A5,5 0 0 1 64,78H44A5,5 0 0 1 39,73V35A5,5 0 0 1 44,30Z" />
+    <!-- 체크 -->
+    <path
+        android:pathData="M47,54L52,59L61,48"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
